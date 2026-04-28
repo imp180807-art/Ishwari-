@@ -1,5 +1,5 @@
 # Ishwari-
-Assignment 1
+Assignment 2
 # Program to declare variables and display their types
 
 integer_value = 10
